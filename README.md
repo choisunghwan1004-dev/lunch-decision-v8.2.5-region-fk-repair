@@ -1,4 +1,10 @@
-# V7.2 — DB/API 안정화 버전
+# 점심 추천 시스템 V8.2.5
+
+[지역 FK 복구 지침](V8.2.5-READ-ME.md)을 따르고 변경 전 기존 DB를 백업하세요. 아래 V7.2 문서는 이전 호환 지침입니다.
+
+---
+
+## V7.2 — DB/API 안정화 버전
 
 > 기존 V7/V7.1 DB를 유지하면서 추천 API의 `cities.country_id` 오류와 Google Places API Key 오류 안내를 수정한 버전입니다.
 
